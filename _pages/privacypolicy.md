@@ -4,49 +4,67 @@ title: Privacy Policy
 include_in_header: true
 ---
 
-**Privacy Policy**
+**Sunrides Privacy Policy**
 
-Isaac Diaz built the Sunrides app as a Free app. This SERVICE is provided by Isaac Diaz at no cost and is intended for use as is.
+Last updated: December 21, 2026
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Sunrides is a free app for riding Sun Metro buses in El Paso, made in El Paso by Diaz Studio, Isaac Diaz's studio. It has no accounts, no ads and no analytics of its own. Sunrides isn't made by, or affiliated with, Sun Metro or the City of El Paso.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+This page covers what Sunrides keeps on your phone, what it sends to other services so it can work, and how to remove it.
 
-**Information Collection and Use**
+**What stays on your phone**
 
-For a better experience, while using Sunrides, you will be asked for permission to access your location. The information requested will be retained on your device and is not collected by me in any way.
+- Your favorite stops and routes, your reminders, your settings (the theme, and whether SunCycle stations show), and up to eight recent places you picked in search, each with its spot on the map.
+- A reminder for a planned trip keeps the time to leave, the trip's first step, where the trip ends and, unless it starts at "Current location", where it starts, each with its spot on the map. If the trip ends at "Current location", that's where you were when you set the reminder. It's removed the first time you open the app after the time to leave has passed.
+- So that reminders arrive, the phone's notifications also hold a copy of each scheduled reminder, including a trip's ends, until it goes off. After that it stays in your notification list until you clear it.
+- The bus timetable, the map, the walking paths and El Paso's address list are built into the app. Finding stops, routes and city addresses, and planning trips, happen on your phone.
 
-**Service Providers**
+These are saved inside the app. Your phone's backup (iCloud on iPhone, Google on Android) can include them, as it does for most apps; that copy follows your phone's backup settings.
 
-I may employ third-party companies and individuals due to the following reasons:
+**Your location**
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+If you allow it, Sunrides uses your location while the app is open: to show where you are on the map, to show the stops near you, to work out walks and start trips from where you are, to show how far places are, to sort search results by distance, to find the nearest stop for a favorite route, and to choose which stops to ask Sun Metro about. It's also sent to Photon with some address searches, as described below. Your phone's location service provides it (Apple's on iPhone; on Android, usually Google Play services).
 
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+If you turn location off while the app is open, Sunrides forgets the last position it had, as if location had been off from the start.
 
-**Security**
+Sunrides doesn't ask for background location. Even so, Android 7, 8 and 9 can keep handing the app your location after you switch away from it: on Android 7 as you move, on 8 and 9 a few times an hour. Sunrides doesn't save or send those. Apart from trip reminders, Sunrides doesn't save your location.
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+**What Sunrides sends, and to whom**
 
-**Links to Other Sites**
+Sunrides contacts these services directly from your phone. Each one sees your phone's internet (IP) address, as any website you visit does. Sunrides doesn't send your name, your contacts, or a device or advertising ID to any of them, and it keeps no cookies.
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+- **Sun Metro** (go.sunmetro.net), for live bus times and where buses are. Sunrides asks when a screen with live buses opens, then about every 20 seconds while it stays open and the app is in use. It asks for stops and routes by Sun Metro's own numbers:
+  - on Home, the stop nearest you, or nearest the spot you moved Home's map to, or downtown if location is off;
+  - for a place you open from search, the stop nearest it and the routes near it;
+  - for a stop you open, that stop and its routes;
+  - for a route you open, that route and, unless you came from a stop or a bus, its stop nearest you within a short walk;
+  - for a trip planned to leave now, the stop where its first bus is boarded and that bus's route;
+  - the routes of the buses on Home and in your favorites.
 
-**Children’s Privacy**
+  No coordinates are sent, but a stop chosen as the one nearest you shows roughly where you are.
+- **Photon** (photon.komoot.io), an address search service run by komoot. It's used only when what you type starts with a house number and El Paso's address list built into the app finds no address for it. The search is sent as you type, after a short pause, so a partly typed address can be sent too. Photon receives what you typed, with "El Paso, Texas" added, and a position to search near. That position is your location if you've allowed it (once you're outside the El Paso area, the last place inside it where the app saw you); otherwise it's the spot you last moved Home's map to, or downtown.
+- **BCycle** (gbfs.bcycle.com), for El Paso's SunCycle bike stations and how many bikes they have. It's asked only while SunCycle stations are switched on in the app or a station page is open. Nothing about you is sent. The Rent button opens BCycle's own app or website, with the station and your type of phone in the link. From there, BCycle's privacy policy applies.
+- **The Sunrides timetable server** (data.sunrides.app, hosted by Cloudflare), to check for a newer bus timetable and download it. It checks shortly after the app opens and when you come back to it, but not again for 24 hours after a successful check. Nothing about you is sent.
+- **sunrides.app**, when you tap Privacy in Settings to open this page. The site is hosted by GitHub, and the page also loads code from Google (jQuery), icons from Font Awesome, and Sunrides' App Store icon from Apple.
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do necessary actions.
+Sun Metro, komoot, BCycle, Cloudflare, GitHub, Google, Font Awesome and Apple have their own privacy policies. Apple and Google may also give app makers crash and usage figures from people who have chosen to share them in their phone's settings.
 
-**Changes to This Privacy Policy**
+**Keeping it safe**
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+Every connection Sunrides makes is encrypted (HTTPS). What it keeps on your phone is protected by your phone's own lock and security.
 
-This policy is effective as of 2021-04-09
+**Removing your data**
 
-**Contact Us**
+In the app, you can remove favorites, reminders and recent places one at a time. Removing a favorite leaves its reminders, which you remove on their own. Deleting the app removes everything it saved on your phone, including anything it no longer shows. A copy in your phone's backup goes according to your phone's backup settings. Sunrides has no accounts and keeps no file about you anywhere but your phone.
 
-If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact me at isaacd.ce@gmail.com.
+**Children**
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+Sunrides asks no one for a name, email address, contacts or account. It asks for location permission and uses location as described above. It isn't designed for children under 13.
+
+**Changes**
+
+If this policy changes, the new version will be posted on this page with a new date.
+
+**Contact**
+
+Questions about this policy: isaac@diazstudio.dev
