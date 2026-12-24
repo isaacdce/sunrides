@@ -120,3 +120,7 @@ collections:
 
 # Markdown rendering
 markdown: kramdown
+
+# Keeps the old privacy policy address working: /privacypolicy/ sends readers to /privacy/.
+plugins:
+  - jekyll-redirect-from

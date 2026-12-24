@@ -2,11 +2,12 @@
 layout: page
 title: Privacy Policy
 include_in_header: true
+redirect_from: /privacypolicy/
 ---
 
 **Sunrides Privacy Policy**
 
-Last updated: December 21, 2026
+Last updated: December 24, 2026
 
 Sunrides is a free app for riding Sun Metro buses in El Paso, made in El Paso by Diaz Studio, Isaac Diaz's studio. It has no accounts, no ads and no analytics of its own. Sunrides isn't made by, or affiliated with, Sun Metro or the City of El Paso.
 
@@ -67,4 +68,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 **Contact**
 
-Questions about this policy: isaac@diazstudio.dev
+Questions about this policy: support@diazstudio.dev
