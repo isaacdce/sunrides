@@ -1,0 +1,215 @@
+/* Colors, type and shapes are the Sunrides app's own, in its light and dark themes. */
+
+@font-face {
+  font-family: Manrope;
+  src: url(fonts/Manrope-Variable.ttf) format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --surface: #FFFFFF;
+  --surface2: #E9EFEF;
+  --line: #D5DFE0;
+  --text: #10222D;
+  --muted: #4D5B61;
+  --brand: #1F6A66;
+  --map: #ECF1F1;
+  --shade: rgba(0, 0, 0, .07);
+  --tile: #FFFFFF;
+  --tile-line: #D5DFE0;
+  --ink: #10222D;
+  /* The app's chip spring (stiffness 600, damping 38) over its 420 ms, and its 240 ms curve. */
+  --spring: linear(0, .101, .307, .523, .706, .84, .929, .982, 1.009, 1.02, 1.021, 1.018, 1.013, 1.009, 1.005, 1.003, 1.001, 1);
+  --standard: cubic-bezier(.2, 0, 0, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #122D42;
+    --surface2: #1A3A52;
+    --line: #26475F;
+    --text: #EAF2F4;
+    --muted: #93A8B3;
+    --brand: #40B4AB;
+    --map: #0F2A40;
+    --shade: rgba(0, 0, 0, .22);
+    --tile: #EAF2F4;
+    --tile-line: #EAF2F4;
+    --ink: #0A1C2E;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { background: var(--surface); color: var(--text); font-family: Manrope, system-ui, sans-serif; font-weight: 600; }
+img, svg, canvas { display: block; }
+[hidden] { display: none !important; }
+
+/* The first screen: the map over the drawer. */
+
+.map {
+  position: relative;
+  container-type: size;
+  /* The mockup's 412 on a 390-wide phone, never so tall that the drawer leaves the first screen. */
+  height: max(300px, min(105.64vw, 100svh - 252px));
+  background: var(--map);
+  border-radius: 0 0 28px 28px;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 2px 6px var(--shade);
+  overflow: hidden;
+  --inset: 8px;
+  --bead: 3.3px;
+  --bead-ring: 1.4px;
+}
+
+/* The network's own box, as large as fits the map with the inset to spare; map.css gives its shape. */
+.stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(100cqw - 2 * var(--inset), (100cqh - 2 * var(--inset)) * var(--net-ratio));
+  transform: translate(-50%, -50%);
+}
+
+.streets { position: absolute; background: url(map/streets-light-small.webp) 0 0 / 100% 100% no-repeat; }
+@media (prefers-color-scheme: dark) { .streets { background-image: url(map/streets-dark-small.webp); } }
+
+.net { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.net path { vector-effect: non-scaling-stroke; }
+.net .casing { stroke: var(--map); stroke-width: 3.6px; }
+.net .routes { stroke-width: 1.9px; }
+
+/* The buses are drawn a little past the network's box, so one on its edge isn't cut. */
+.buses { position: absolute; left: -8px; top: -8px; width: calc(100% + 16px); height: calc(100% + 16px); opacity: 0; transition: opacity 240ms var(--standard); }
+.buses.on { opacity: 1; }
+
+.clock {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  min-width: 84px;
+  height: 32px;
+  padding: 0 12px;
+  display: grid;
+  place-items: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 240ms var(--standard);
+}
+.clock.on { opacity: 1; }
+
+.credit { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; color: var(--muted); }
+.credit summary { width: 44px; height: 44px; padding: 14px; list-style: none; cursor: pointer; }
+.credit summary::-webkit-details-marker { display: none; }
+.credit svg { width: 16px; height: 16px; }
+.credit p { position: absolute; left: 40px; bottom: 8px; padding: 7px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; font-size: 12px; line-height: 1; white-space: nowrap; color: var(--muted); }
+
+.drawer { padding: 26px 24px 0; min-height: 252px; }
+.id { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
+.icon { width: 56px; height: 56px; border-radius: 22.5%; }
+.name { font-weight: 800; font-size: 32px; line-height: 1.1; letter-spacing: -.6px; }
+.line { font-size: 17px; line-height: 1.4; margin-top: 16px; }
+.get { margin-top: 22px; }
+.scan { display: none; }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; }
+.store { display: inline-block; border-radius: 9px; transition: transform 420ms var(--spring); }
+.store:active { transform: scale(.94); }
+.store img { height: 52px; width: auto; }
+
+/* The rider's questions, the facts, and the button again. */
+
+section { padding-top: 44px; }
+section h2 { font-weight: 800; font-size: 28px; line-height: 1.1; letter-spacing: -.4px; padding: 0 24px; }
+section p { font-size: 16px; line-height: 1.4; color: var(--muted); padding: 10px 24px 0; }
+.shot { width: calc(100% - 32px); max-width: 358px; height: auto; margin: 20px 16px 0; border-radius: 28px; border: 1px solid var(--line); box-shadow: 0 2px 6px var(--shade); }
+/* Each screen's shape, so the page doesn't move as they load. */
+.shot.home, .shot.directions { aspect-ratio: 1074 / 1721; }
+.shot.leave { aspect-ratio: 1074 / 700; }
+.shot.live { aspect-ratio: 1074 / 1050; }
+
+.facts { list-style: none; margin: 52px 24px 0; border-top: 1px solid var(--line); }
+.facts li { font-weight: 800; font-size: 20px; line-height: 1.25; letter-spacing: -.2px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.again { padding: 32px 24px 0; display: flex; flex-wrap: wrap; gap: 12px; }
+
+footer { margin-top: 44px; padding: 26px 24px 34px; background: var(--surface2); }
+footer p { font-size: 13px; line-height: 1.45; color: var(--muted); margin-bottom: 8px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; }
+footer nav a { font-weight: 700; font-size: 14px; color: var(--text); text-decoration: none; }
+
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 6px; }
+
+/* Privacy and terms. */
+
+.top { padding: 20px 24px 0; }
+.top .icon { width: 40px; height: 40px; }
+.top .name { font-size: 22px; letter-spacing: -.3px; }
+.legal { max-width: 720px; margin: 0 auto; padding: 28px 24px 20px; font-weight: 500; font-size: 16px; line-height: 1.6; }
+.legal > * + * { margin-top: 14px; }
+.legal h1, .legal h2, .legal h3 { font-weight: 800; line-height: 1.2; letter-spacing: -.2px; margin-top: 32px; }
+.legal h1 { font-size: 26px; }
+.legal h2 { font-size: 21px; }
+.legal h3 { font-size: 18px; }
+.legal strong { font-weight: 800; }
+.legal ul, .legal ol { padding-left: 22px; }
+.legal li + li { margin-top: 6px; }
+.legal a { color: var(--brand); }
+
+/* A wide window: the drawer beside the map. */
+
+@media (min-width: 900px) {
+  .first { display: flex; height: 100vh; min-height: 620px; }
+  .map {
+    flex: 1;
+    height: auto;
+    border-radius: 28px 0 0 28px;
+    border-bottom: 0;
+    border-left: 1px solid var(--line);
+    box-shadow: -2px 0 6px var(--shade);
+    --inset: 30px;
+    --bead: 4.7px;
+    --bead-ring: 2px;
+  }
+  .streets { background-image: url(map/streets-light-large.webp); }
+  .net .casing { stroke-width: 5.4px; }
+  .net .routes { stroke-width: 2.7px; }
+  .drawer { order: -1; flex: none; width: 560px; min-height: 0; padding: 0 40px 24px 88px; display: flex; flex-direction: column; justify-content: center; }
+  .first .id { gap: 20px; }
+  .first .icon { width: 76px; height: 76px; }
+  .first .name { font-size: 56px; line-height: 1; letter-spacing: -1.7px; }
+  .line { font-size: 22px; letter-spacing: -.2px; margin-top: 28px; white-space: nowrap; }
+  .line span { display: block; }
+  .get { display: flex; align-items: center; gap: 20px; margin-top: 40px; }
+  .scan { display: block; width: 124px; height: 124px; padding: 8px; background: var(--tile); border: 1px solid var(--tile-line); border-radius: 16px; }
+  .qr { width: 100%; height: 100%; fill: var(--ink); }
+  .stores { flex-direction: column; }
+  .stores .store img { width: 156px; height: auto; }
+
+  .more { max-width: 1040px; margin: 0 auto; padding: 0 40px; }
+  section { padding-top: 96px; display: grid; grid-template-columns: 1fr 358px; gap: 64px; align-items: center; }
+  section h2 { font-size: 40px; letter-spacing: -1px; padding: 0; }
+  section p { font-size: 20px; padding: 14px 0 0; max-width: 30em; }
+  .shot { width: 358px; margin: 0; }
+  .facts { margin: 96px 0 0; }
+  .facts li { font-size: 24px; padding: 22px 0; }
+  .again { padding: 36px 0 0; }
+  footer { margin-top: 72px; padding: 32px max(40px, calc((100vw - 960px) / 2)) 40px; }
+  .top { padding: 28px 40px 0; }
+}
+
+@media (min-width: 900px) and (prefers-color-scheme: dark) {
+  .streets { background-image: url(map/streets-dark-large.webp); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .store { transition: none; }
+  .buses, .clock { transition-duration: 240ms; transition-timing-function: linear; }
+}

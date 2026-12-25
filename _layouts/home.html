@@ -1,0 +1,60 @@
+---
+layout: default
+---
+{%- assign w = site.data.words[page.lang] -%}
+<main>
+  <div class="first">
+    <div class="map">
+      <div class="stage">
+        <div class="streets"></div>
+        {% include network.svg %}
+        <canvas class="buses" data-src="/assets/map/buses.bin" aria-hidden="true"></canvas>
+      </div>
+      <div class="clock" data-am="{{ w.am }}" data-pm="{{ w.pm }}" aria-hidden="true" hidden></div>
+      <details class="credit">
+        <summary aria-label="{{ w.credits_label }}"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="7.3" y="7" width="1.4" height="4.4" rx=".7" fill="currentColor"/><circle cx="8" cy="5" r=".9" fill="currentColor"/></svg></summary>
+        <p>{{ w.credits }}</p>
+      </details>
+    </div>
+    <div class="drawer">
+      <div class="id"><img class="icon" src="/assets/icon.svg" alt="" width="56" height="56"><h1 class="name">Sunrides</h1></div>
+      <p class="line">{{ w.line_a }} <span>{{ w.line_b }}</span></p>
+      <div class="get">
+        <div class="scan" role="img" aria-label="{{ w.qr }}">{% include qr.svg %}</div>
+        <div class="stores">
+          <a class="store" href="{{ site.appstore_link }}"><img src="/assets/appstore.png" alt="{{ w.appstore }}" width="152" height="52"></a>
+          {%- if site.playstore_link %}
+          <a class="store play" href="{{ site.playstore_link }}"><img src="/assets/playstore.png" alt="{{ w.playstore }}" width="177" height="52"></a>
+          {%- endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="more">
+    {%- for s in w.sections %}
+    <section>
+      <div class="say">
+        <h2>{{ s.heading }}</h2>
+        <p>{{ s.line }}</p>
+      </div>
+      <picture>
+        <source srcset="/assets/screens/{{ s.screen }}-dark-{{ w.screens }}.webp" media="(prefers-color-scheme: dark)">
+        <img class="shot {{ s.screen }}" src="/assets/screens/{{ s.screen }}-light-{{ w.screens }}.webp" alt="{{ s.alt }}" loading="lazy" decoding="async">
+      </picture>
+    </section>
+    {%- endfor %}
+
+    <ul class="facts">
+      {%- for f in w.facts %}
+      <li>{{ f }}</li>
+      {%- endfor %}
+    </ul>
+    <div class="again">
+      <a class="store" href="{{ site.appstore_link }}"><img src="/assets/appstore.png" alt="{{ w.appstore }}" width="152" height="52"></a>
+      {%- if site.playstore_link %}
+      <a class="store play" href="{{ site.playstore_link }}"><img src="/assets/playstore.png" alt="{{ w.playstore }}" width="177" height="52"></a>
+      {%- endif %}
+    </div>
+  </div>
+</main>

@@ -1,0 +1,7 @@
+# Each page's address in English and in Spanish, for the language switch.
+- en: /
+  es: /es/
+- en: /privacy/
+  es: /es/privacidad/
+- en: /terms/
+  es: /es/terminos/

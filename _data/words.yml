@@ -1,0 +1,88 @@
+# Every line the pages show, in English and in Spanish. The two lists carry the same keys.
+# "screens" names the language of the app screens a page shows.
+
+en:
+  line_a: Know when your Sun Metro bus comes,
+  line_b: and when to leave for it.
+  appstore: Download on the App Store
+  playstore: Get it on Google Play
+  qr: QR code for sunrides.app
+  am: am
+  pm: pm
+  credits_label: Map credits
+  credits: Map data © OpenStreetMap contributors
+  screens: en
+  sections:
+    - screen: home
+      heading: When’s my bus?
+      line: Every route near you, and the minutes until each one comes.
+      alt: Sunrides’ home screen, listing nearby routes with the minutes until each bus.
+    - screen: leave
+      heading: Can I make it?
+      line: Sunrides counts the walk to your stop and tells you when to leave.
+      alt: A stop’s next bus in Sunrides, with when to leave to catch it.
+    - screen: live
+      heading: Where is it now?
+      line: When a bus is sharing its location, you see it moving on the map.
+      alt: A bus moving along its route on Sunrides’ map.
+    - screen: directions
+      heading: How do I get there?
+      line: Directions by bus and on foot, worked out on your phone.
+      alt: Directions in Sunrides, with a walk, a bus ride and the time of each step.
+  facts:
+    - Free. No account, no ads.
+    - Schedules, the map and directions work without signal.
+    - In English and Spanish.
+  not_made_by: Sunrides isn’t made by Sun Metro or the City of El Paso.
+  sources: Bus schedules from Sun Metro. Map data © OpenStreetMap contributors.
+  made_in: Made in El Paso by Diaz Studio.
+  privacy: Privacy
+  privacy_url: /privacy/
+  terms: Terms
+  terms_url: /terms/
+  home_url: /
+  other: Español
+  other_lang: es
+
+es:
+  line_a: "Tu autobús de Sun Metro:"
+  line_b: cuándo pasa y cuándo salir.
+  appstore: Descárgalo en el App Store
+  playstore: Disponible en Google Play
+  qr: Código QR de sunrides.app
+  am: a. m.
+  pm: p. m.
+  credits_label: Créditos del mapa
+  credits: Datos del mapa © colaboradores de OpenStreetMap
+  screens: en
+  sections:
+    - screen: home
+      heading: ¿Cuándo pasa mi autobús?
+      line: Todas las rutas cerca de ti y los minutos que faltan para cada una.
+      alt: La pantalla de inicio de Sunrides, con las rutas cercanas y los minutos que faltan para cada autobús.
+    - screen: leave
+      heading: ¿Lo alcanzo?
+      line: Sunrides cuenta la caminata a tu parada y te dice cuándo salir.
+      alt: El próximo autobús de una parada en Sunrides, con la hora a la que debes salir para alcanzarlo.
+    - screen: live
+      heading: ¿Por dónde viene?
+      line: Cuando un autobús comparte su ubicación, lo ves moverse en el mapa.
+      alt: Un autobús moviéndose por su ruta en el mapa de Sunrides.
+    - screen: directions
+      heading: ¿Cómo llego?
+      line: Cómo llegar en autobús y a pie, calculado en tu teléfono.
+      alt: Cómo llegar en Sunrides, con una caminata, un viaje en autobús y la hora de cada paso.
+  facts:
+    - Gratis. Sin cuenta, sin anuncios.
+    - Los horarios, el mapa y cómo llegar funcionan sin señal.
+    - En español y en inglés.
+  not_made_by: Sunrides no es de Sun Metro ni de la Ciudad de El Paso.
+  sources: Horarios de autobús de Sun Metro. Datos del mapa © colaboradores de OpenStreetMap.
+  made_in: Hecho en El Paso por Diaz Studio.
+  privacy: Privacidad
+  privacy_url: /es/privacidad/
+  terms: Términos
+  terms_url: /es/terminos/
+  home_url: /es/
+  other: English
+  other_lang: en
