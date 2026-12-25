@@ -54,7 +54,7 @@ es:
   pm: p. m.
   credits_label: Créditos del mapa
   credits: Datos del mapa © colaboradores de OpenStreetMap
-  screens: en
+  screens: es
   sections:
     - screen: home
       heading: ¿Cuándo pasa mi autobús?
