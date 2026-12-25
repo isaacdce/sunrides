@@ -2,8 +2,9 @@
 # "screens" names the language of the app screens a page shows.
 
 en:
-  line_a: Know when your Sun Metro bus comes,
-  line_b: and when to leave for it.
+  line_a: El Paso’s whole transit system
+  line_b: on your phone, lightning fast
+  line_c: and easy to navigate.
   appstore: Download on the App Store
   playstore: Get it on Google Play
   qr: QR code for sunrides.app
@@ -15,24 +16,25 @@ en:
   sections:
     - screen: home
       heading: When’s my bus?
-      line: Every route near you, and the minutes until each one comes.
+      line: Every Sun Metro route, BRIO and the streetcar included, is stored on your phone, so the buses near you are on screen the moment you open the app, with the minutes until each one comes.
       alt: Sunrides’ home screen, listing nearby routes with the minutes until each bus.
     - screen: leave
       heading: Can I make it?
-      line: Sunrides counts the walk to your stop and tells you when to leave.
+      line: Sunrides knows over 6,500 miles of El Paso’s walkable streets, so it measures your real walk to the stop and tells you exactly when to leave.
       alt: A stop’s next bus in Sunrides, with when to leave to catch it.
     - screen: live
       heading: Where is it now?
-      line: When a bus is sharing its location, you see it moving on the map.
+      line: When a bus shares its location, you watch it move along its route, on a map drawn by our own engine at up to 120 frames per second.
       alt: A bus moving along its route on Sunrides’ map.
     - screen: directions
       heading: How do I get there?
-      line: Directions by bus and on foot, worked out on your phone.
+      line: Our planner works out the whole trip, walks and transfers included, across all 1,985 stops in half a millisecond, even with no signal.
       alt: Directions in Sunrides, with a walk, a bus ride and the time of each step.
   facts:
-    - Free. No account, no ads.
-    - Schedules, the map and directions work without signal.
-    - In English and Spanish.
+    - Completely free, with no account and no ads.
+    - Timetables, the map and directions all work without signal.
+    - Everything in English and in Spanish.
+    - We built it to give El Paso the kind of transit app most cities don’t have.
   not_made_by: Sunrides isn’t made by Sun Metro or the City of El Paso.
   sources: Bus schedules from Sun Metro. Map data © OpenStreetMap contributors.
   made_in: Made in El Paso by Diaz Studio.
@@ -45,8 +47,9 @@ en:
   other_lang: es
 
 es:
-  line_a: "Tu autobús de Sun Metro:"
-  line_b: cuándo pasa y cuándo salir.
+  line_a: Todo el transporte público de El Paso
+  line_b: en tu teléfono, rapidísimo
+  line_c: y fácil de usar.
   appstore: Descárgalo en el App Store
   playstore: Disponible en Google Play
   qr: Código QR de sunrides.app
@@ -58,24 +61,25 @@ es:
   sections:
     - screen: home
       heading: ¿Cuándo pasa mi autobús?
-      line: Todas las rutas cerca de ti y los minutos que faltan para cada una.
+      line: Todas las rutas de Sun Metro, incluidos BRIO y el tranvía, están guardadas en tu teléfono, así que los autobuses cerca de ti aparecen en cuanto abres la app, con los minutos que faltan para cada uno.
       alt: La pantalla de inicio de Sunrides, con las rutas cercanas y los minutos que faltan para cada autobús.
     - screen: leave
       heading: ¿Lo alcanzo?
-      line: Sunrides cuenta la caminata a tu parada y te dice cuándo salir.
+      line: Sunrides conoce más de 6,500 millas de calles de El Paso por las que se puede caminar, así que mide tu caminata real a la parada y te dice exactamente cuándo salir.
       alt: El próximo autobús de una parada en Sunrides, con la hora a la que debes salir para alcanzarlo.
     - screen: live
       heading: ¿Por dónde viene?
-      line: Cuando un autobús comparte su ubicación, lo ves moverse en el mapa.
+      line: Cuando un autobús comparte su ubicación, lo ves avanzar por su ruta, en un mapa que dibuja nuestro propio motor a hasta 120 cuadros por segundo.
       alt: Un autobús moviéndose por su ruta en el mapa de Sunrides.
     - screen: directions
       heading: ¿Cómo llego?
-      line: Cómo llegar en autobús y a pie, calculado en tu teléfono.
+      line: Nuestro planificador calcula el viaje completo, con caminatas y transbordos, entre las 1,985 paradas en medio milisegundo, incluso sin señal.
       alt: Cómo llegar en Sunrides, con una caminata, un viaje en autobús y la hora de cada paso.
   facts:
-    - Gratis. Sin cuenta, sin anuncios.
+    - Totalmente gratis, sin cuenta y sin anuncios.
     - Los horarios, el mapa y cómo llegar funcionan sin señal.
-    - En español y en inglés.
+    - Todo en español y en inglés.
+    - La hicimos para darle a El Paso la clase de app de transporte que la mayoría de las ciudades no tiene.
   not_made_by: Sunrides no es de Sun Metro ni de la Ciudad de El Paso.
   sources: Horarios de autobús de Sun Metro. Datos del mapa © colaboradores de OpenStreetMap.
   made_in: Hecho en El Paso por Diaz Studio.
