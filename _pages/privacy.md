@@ -46,9 +46,9 @@ Sunrides contacts these services directly from your phone. Each one sees your ph
 - **Photon** (photon.komoot.io), an address search service run by komoot. It's used only when what you type starts with a house number and El Paso's address list built into the app finds no address for it. The search is sent as you type, after a short pause, so a partly typed address can be sent too. Photon receives what you typed, with "El Paso, Texas" added, and a position to search near. That position is your location if you've allowed it (once you're outside the El Paso area, the last place inside it where the app saw you); otherwise it's the spot you last moved Home's map to, or downtown.
 - **BCycle** (gbfs.bcycle.com), for El Paso's SunCycle bike stations and how many bikes they have. It's asked only while SunCycle stations are switched on in the app or a station page is open. Nothing about you is sent. The Rent button opens BCycle's own app or website, with the station and your type of phone in the link. From there, BCycle's privacy policy applies.
 - **The Sunrides timetable server** (data.sunrides.app, hosted by Cloudflare), to check for a newer bus timetable and download it. It checks shortly after the app opens and when you come back to it, but not again for 24 hours after a successful check. Nothing about you is sent.
-- **sunrides.app**, when you tap Privacy in Settings to open this page. The site is hosted by GitHub, and the page also loads code from Google (jQuery), icons from Font Awesome, and Sunrides' App Store icon from Apple.
+- **sunrides.app**, when you tap Privacy in Settings to open this page. The site is hosted by GitHub and loads nothing from anyone else. If you switch its language, your browser remembers that choice on your phone; it isn't sent anywhere.
 
-Sun Metro, komoot, BCycle, Cloudflare, GitHub, Google, Font Awesome and Apple have their own privacy policies. Apple and Google may also give app makers crash and usage figures from people who have chosen to share them in their phone's settings.
+Sun Metro, komoot, BCycle, Cloudflare, GitHub, Google and Apple have their own privacy policies. Apple and Google may also give app makers crash and usage figures from people who have chosen to share them in their phone's settings.
 
 **Keeping it safe**
 
