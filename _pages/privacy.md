@@ -7,7 +7,7 @@ redirect_from: /privacypolicy/
 
 **Sunrides Privacy Policy**
 
-Last updated: December 24, 2026
+Last updated: December 27, 2026
 
 Sunrides is a free app for riding Sun Metro buses in El Paso, made in El Paso by Diaz Studio, Isaac Diaz's studio. It has no accounts, no ads and no analytics of its own. Sunrides isn't made by, or affiliated with, Sun Metro or the City of El Paso.
 
@@ -46,9 +46,10 @@ Sunrides contacts these services directly from your phone. Each one sees your ph
 - **Photon** (photon.komoot.io), an address search service run by komoot. It's used only when what you type starts with a house number and El Paso's address list built into the app finds no address for it. The search is sent as you type, after a short pause, so a partly typed address can be sent too. Photon receives what you typed, with "El Paso, Texas" added, and a position to search near. That position is your location if you've allowed it (once you're outside the El Paso area, the last place inside it where the app saw you); otherwise it's the spot you last moved Home's map to, or downtown.
 - **BCycle** (gbfs.bcycle.com), for El Paso's SunCycle bike stations and how many bikes they have. It's asked only while SunCycle stations are switched on in the app or a station page is open. Nothing about you is sent. The Rent button opens BCycle's own app or website, with the station and your type of phone in the link. From there, BCycle's privacy policy applies.
 - **The Sunrides timetable server** (data.sunrides.app, hosted by Cloudflare), to check for a newer bus timetable and download it. It checks shortly after the app opens and when you come back to it, but not again for 24 hours after a successful check. Nothing about you is sent.
+- **The Sunrides feedback address** (feedback.sunrides.app, run on Cloudflare), only when you send feedback from Settings or report a problem from a stop's page. It receives what you wrote, your email address if you gave one, and the details the form lists: the stop if you're reporting one, the app's version, your phone's system and its version, the timetable's end date and the app's language. Never your location. Cloudflare hands it to Resend, a mail service, which delivers it to the studio's mailbox, hosted by Microsoft. So that one connection can't flood it, Cloudflare keeps a count of the day's messages beside your IP address for two days.
 - **sunrides.app**, when you tap Privacy in Settings to open this page. The site is hosted by GitHub and loads nothing from anyone else. If you switch its language, your browser remembers that choice on your phone; it isn't sent anywhere.
 
-Sun Metro, komoot, BCycle, Cloudflare, GitHub, Google and Apple have their own privacy policies. Apple and Google may also give app makers crash and usage figures from people who have chosen to share them in their phone's settings.
+Sun Metro, komoot, BCycle, Cloudflare, Resend, Microsoft, GitHub, Google and Apple have their own privacy policies. Apple and Google may also give app makers crash and usage figures from people who have chosen to share them in their phone's settings.
 
 **Keeping it safe**
 
@@ -56,11 +57,11 @@ Every connection Sunrides makes is encrypted (HTTPS). What it keeps on your phon
 
 **Removing your data**
 
-In the app, you can remove favorites, reminders and recent places one at a time. Removing a favorite leaves its reminders, which you remove on their own. Deleting the app removes everything it saved on your phone, including anything it no longer shows. A copy in your phone's backup goes according to your phone's backup settings. Sunrides has no accounts and keeps no file about you anywhere but your phone.
+In the app, you can remove favorites, reminders and recent places one at a time. Removing a favorite leaves its reminders, which you remove on their own. Deleting the app removes everything it saved on your phone, including anything it no longer shows. A copy in your phone's backup goes according to your phone's backup settings. Sunrides has no accounts. The only thing it keeps about you outside your phone is feedback you chose to send: the studio keeps that mail to answer it and to fix what it reports. To have yours deleted, write to support@diazstudio.dev.
 
 **Children**
 
-Sunrides asks no one for a name, email address, contacts or account. It asks for location permission and uses location as described above. It isn't designed for children under 13.
+Sunrides asks no one for a name, contacts or an account. An email address is asked for only on the feedback form, and it's optional. It asks for location permission and uses location as described above. It isn't designed for children under 13.
 
 **Changes**
 

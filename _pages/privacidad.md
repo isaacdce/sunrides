@@ -7,7 +7,7 @@ permalink: /es/privacidad/
 
 **Política de privacidad de Sunrides**
 
-Última actualización: 24 de diciembre de 2026
+Última actualización: 27 de diciembre de 2026
 
 Esta es una traducción. Si esta versión y la [versión en inglés](/privacy/) no coinciden, vale la versión en inglés.
 
@@ -48,9 +48,10 @@ Sunrides se comunica con estos servicios directamente desde tu teléfono. Cada u
 - **Photon** (photon.komoot.io), un servicio de búsqueda de direcciones operado por komoot. Se usa solo cuando lo que escribes empieza con un número de casa y la lista de direcciones de El Paso incluida en la app no encuentra ninguna dirección para eso. La búsqueda se envía mientras escribes, después de una pausa corta, así que también se puede enviar una dirección escrita a medias. Photon recibe lo que escribiste, con «El Paso, Texas» agregado, y una posición cerca de la cual buscar. Esa posición es tu ubicación si lo permitiste (una vez que estás fuera del área de El Paso, el último lugar dentro de ella donde la app te vio); si no, es el punto al que moviste por última vez el mapa de Inicio, o el centro.
 - **BCycle** (gbfs.bcycle.com), para las estaciones de bicis SunCycle de El Paso y cuántas bicis tienen. Solo se le pregunta mientras las estaciones SunCycle están activadas en la app o hay una página de estación abierta. No se envía nada sobre ti. El botón Rentar abre la propia app o sitio web de BCycle, con la estación y tu tipo de teléfono en el enlace. A partir de ahí, se aplica la política de privacidad de BCycle.
 - **El servidor de horarios de Sunrides** (data.sunrides.app, alojado en Cloudflare), para revisar si hay un horario de autobuses más nuevo y descargarlo. Revisa poco después de que se abre la app y cuando regresas a ella, pero no otra vez durante 24 horas después de una revisión exitosa. No se envía nada sobre ti.
+- **La dirección de comentarios de Sunrides** (feedback.sunrides.app, que corre en Cloudflare), solo cuando envías comentarios desde Ajustes o reportas un problema desde la página de una parada. Recibe lo que escribiste, tu correo si lo diste, y los detalles que el formulario enumera: la parada si estás reportando una, la versión de la app, el sistema de tu teléfono y su versión, la fecha final del horario y el idioma de la app. Nunca tu ubicación. Cloudflare se lo pasa a Resend, un servicio de correo, que lo entrega al buzón del estudio, alojado en Microsoft. Para que una sola conexión no pueda saturarlo, Cloudflare guarda durante dos días una cuenta de los mensajes del día junto a tu dirección IP.
 - **sunrides.app**, cuando tocas Privacidad en Ajustes para abrir esta página. El sitio está alojado en GitHub y no carga nada de nadie más. Si le cambias el idioma, tu navegador recuerda esa elección en tu teléfono; no se envía a ningún lado.
 
-Sun Metro, komoot, BCycle, Cloudflare, GitHub, Google y Apple tienen sus propias políticas de privacidad. Apple y Google también pueden darles a los creadores de apps cifras de fallas y de uso de las personas que eligieron compartirlas en los ajustes de su teléfono.
+Sun Metro, komoot, BCycle, Cloudflare, Resend, Microsoft, GitHub, Google y Apple tienen sus propias políticas de privacidad. Apple y Google también pueden darles a los creadores de apps cifras de fallas y de uso de las personas que eligieron compartirlas en los ajustes de su teléfono.
 
 **Mantenerlo seguro**
 
@@ -58,11 +59,11 @@ Toda conexión que hace Sunrides está cifrada (HTTPS). Lo que guarda en tu tel�
 
 **Quitar tus datos**
 
-En la app, puedes quitar favoritos, recordatorios y lugares recientes uno por uno. Quitar un favorito deja sus recordatorios, que quitas por separado. Eliminar la app quita todo lo que guardó en tu teléfono, incluido lo que ya no muestra. Una copia en el respaldo de tu teléfono se va según los ajustes de respaldo de tu teléfono. Sunrides no tiene cuentas y no guarda ningún expediente sobre ti en ningún lugar que no sea tu teléfono.
+En la app, puedes quitar favoritos, recordatorios y lugares recientes uno por uno. Quitar un favorito deja sus recordatorios, que quitas por separado. Eliminar la app quita todo lo que guardó en tu teléfono, incluido lo que ya no muestra. Una copia en el respaldo de tu teléfono se va según los ajustes de respaldo de tu teléfono. Sunrides no tiene cuentas. Lo único que guarda sobre ti fuera de tu teléfono son los comentarios que decidiste enviar: el estudio guarda ese correo para responderlo y para arreglar lo que reporta. Para que borren el tuyo, escribe a support@diazstudio.dev.
 
 **Niños**
 
-Sunrides no le pide a nadie nombre, dirección de correo electrónico, contactos ni cuenta. Pide permiso de ubicación y usa la ubicación como se describe arriba. No está diseñada para niños menores de 13 años.
+Sunrides no le pide a nadie nombre, contactos ni cuenta. Solo el formulario de comentarios pide una dirección de correo electrónico, y es opcional. Pide permiso de ubicación y usa la ubicación como se describe arriba. No está diseñada para niños menores de 13 años.
 
 **Cambios**
 
